@@ -180,7 +180,7 @@ const scheduleData = [
         "date": "11월29일(일) 07:50",
         "category": "일요리그",
         "match": "Home_Instagram vs 캐넌즈",
-        "result": null,
-        "score": null
+        "result": "승",
+        "score": "7:0"
     }
 ];
